@@ -6,6 +6,6 @@ Vervang de drie regels met `VUL AAN` door nummers die jij graag hoort.
 
 | Titel | Artiest |
 |---|---|
-| VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN |
+| Aches Anthem | Grey Code |
+| Unity | Tenkei |
+| Dubplate | Harley D |
